@@ -69,9 +69,9 @@
       "profile_fields": []
     },
     "1dayluo": {
-      "checked_at": "2026-11-05T18:02:42Z",
-      "followers": 47,
-      "following": 192,
+      "checked_at": "2026-12-06T06:03:41Z",
+      "followers": 48,
+      "following": 193,
       "public_repos": 76,
       "created_at": "2017-09-09T09:19:57Z",
       "contributions": 2,
@@ -265,8 +265,8 @@
       ]
     },
     "abjutus": {
-      "checked_at": "2026-11-05T18:02:43Z",
-      "followers": 100,
+      "checked_at": "2026-12-06T06:03:40Z",
+      "followers": 95,
       "following": 726,
       "public_repos": 8,
       "created_at": "2015-05-08T14:19:43Z",
@@ -536,9 +536,9 @@
       "profile_fields": []
     },
     "batermj": {
-      "checked_at": "2026-11-05T06:04:17Z",
-      "followers": 1802,
-      "following": 57175,
+      "checked_at": "2026-12-06T06:03:41Z",
+      "followers": 1798,
+      "following": 57167,
       "public_repos": 2394,
       "created_at": "2010-04-23T03:23:12Z",
       "contributions": 0,
@@ -758,12 +758,12 @@
       ]
     },
     "ChengYan-3721": {
-      "checked_at": "2026-11-06T00:06:23Z",
-      "followers": 3,
+      "checked_at": "2026-12-06T06:03:40Z",
+      "followers": 2,
       "following": 5,
       "public_repos": 14,
       "created_at": "2022-04-22T00:16:33Z",
-      "contributions": 1,
+      "contributions": 0,
       "profile_fields": [
         "name"
       ]
@@ -847,12 +847,12 @@
       ]
     },
     "crazy-dogman": {
-      "checked_at": "2026-11-05T12:04:07Z",
-      "followers": 9,
+      "checked_at": "2026-12-06T06:03:41Z",
+      "followers": 10,
       "following": 30,
       "public_repos": 17,
       "created_at": "2020-01-06T02:17:41Z",
-      "contributions": 34,
+      "contributions": 28,
       "profile_fields": []
     },
     "crisprking": {
@@ -1241,12 +1241,12 @@
       ]
     },
     "Dynesshely": {
-      "checked_at": "2026-11-05T18:02:42Z",
-      "followers": 119,
+      "checked_at": "2026-12-06T06:03:40Z",
+      "followers": 120,
       "following": 106,
-      "public_repos": 39,
+      "public_repos": 47,
       "created_at": "2019-05-18T03:00:06Z",
-      "contributions": 5085,
+      "contributions": 5973,
       "profile_fields": [
         "name",
         "bio",
@@ -1294,12 +1294,12 @@
       "profile_fields": []
     },
     "famasoon": {
-      "checked_at": "2026-11-06T00:06:23Z",
-      "followers": 345,
-      "following": 3134,
-      "public_repos": 216,
+      "checked_at": "2026-12-06T06:03:41Z",
+      "followers": 346,
+      "following": 3136,
+      "public_repos": 217,
       "created_at": "2016-03-24T04:34:42Z",
-      "contributions": 11,
+      "contributions": 13,
       "profile_fields": [
         "name",
         "bio",
@@ -1616,9 +1616,9 @@
       ]
     },
     "houkensjtu": {
-      "checked_at": "2026-11-06T00:06:23Z",
-      "followers": 170,
-      "following": 551,
+      "checked_at": "2026-12-06T06:03:40Z",
+      "followers": 165,
+      "following": 555,
       "public_repos": 89,
       "created_at": "2012-11-08T04:07:15Z",
       "contributions": 42,
@@ -2016,12 +2016,12 @@
       ]
     },
     "kasuganosoras": {
-      "checked_at": "2026-11-05T00:06:42Z",
-      "followers": 1166,
+      "checked_at": "2026-12-06T06:03:41Z",
+      "followers": 1165,
       "following": 46,
-      "public_repos": 118,
+      "public_repos": 122,
       "created_at": "2017-12-08T01:16:39Z",
-      "contributions": 93,
+      "contributions": 129,
       "profile_fields": [
         "name",
         "bio",
@@ -2031,13 +2031,14 @@
       ]
     },
     "kenvix": {
-      "checked_at": "2026-11-06T00:06:23Z",
+      "checked_at": "2026-12-06T06:03:41Z",
       "followers": 515,
       "following": 90,
-      "public_repos": 109,
+      "public_repos": 112,
       "created_at": "2013-05-28T06:33:30Z",
-      "contributions": 36,
+      "contributions": 227,
       "profile_fields": [
+        "name",
         "bio",
         "company",
         "location",
@@ -2200,12 +2201,12 @@
       ]
     },
     "L0dyv": {
-      "checked_at": "2026-11-05T18:02:42Z",
+      "checked_at": "2026-12-06T06:03:40Z",
       "followers": 1,
       "following": 22,
-      "public_repos": 15,
+      "public_repos": 16,
       "created_at": "2024-05-26T14:13:18Z",
-      "contributions": 228,
+      "contributions": 337,
       "profile_fields": []
     },
     "lamia76": {
@@ -3071,12 +3072,12 @@
       "profile_fields": []
     },
     "pine": {
-      "checked_at": "2026-11-05T12:04:08Z",
-      "followers": 386,
-      "following": 328,
+      "checked_at": "2026-12-06T06:03:40Z",
+      "followers": 387,
+      "following": 327,
       "public_repos": 271,
       "created_at": "2013-08-17T05:55:19Z",
-      "contributions": 401,
+      "contributions": 406,
       "profile_fields": [
         "name",
         "bio",
@@ -4326,9 +4327,9 @@
       ]
     },
     "Westkest": {
-      "checked_at": "2026-11-06T00:06:23Z",
+      "checked_at": "2026-12-06T06:03:41Z",
       "followers": 20,
-      "following": 152,
+      "following": 151,
       "public_repos": 7,
       "created_at": "2021-06-02T13:11:31Z",
       "contributions": 0,
@@ -4607,8 +4608,8 @@
       "profile_fields": []
     },
     "yvanwangl": {
-      "checked_at": "2026-11-05T12:04:07Z",
-      "followers": 126,
+      "checked_at": "2026-12-06T06:03:41Z",
+      "followers": 127,
       "following": 351,
       "public_repos": 95,
       "created_at": "2015-03-10T09:29:13Z",
@@ -4620,12 +4621,12 @@
       ]
     },
     "yyrdl": {
-      "checked_at": "2026-11-05T12:04:08Z",
-      "followers": 46,
-      "following": 82,
+      "checked_at": "2026-12-06T06:03:41Z",
+      "followers": 45,
+      "following": 83,
       "public_repos": 93,
       "created_at": "2014-07-20T04:52:02Z",
-      "contributions": 2,
+      "contributions": 0,
       "profile_fields": [
         "name",
         "company",
