@@ -729,8 +729,8 @@
       ]
     },
     "carolmessina28-byte": {
-      "checked_at": "2026-11-07T12:03:36Z",
-      "followers": 17,
+      "checked_at": "2026-12-08T18:03:20Z",
+      "followers": 15,
       "following": 102,
       "public_repos": 0,
       "created_at": "2026-08-21T11:06:42Z",
@@ -2686,10 +2686,10 @@
       ]
     },
     "moeshin": {
-      "checked_at": "2026-11-07T06:03:37Z",
-      "followers": 63,
-      "following": 31,
-      "public_repos": 105,
+      "checked_at": "2026-12-08T18:03:19Z",
+      "followers": 62,
+      "following": 30,
+      "public_repos": 108,
       "created_at": "2017-05-01T05:54:46Z",
       "contributions": 37,
       "profile_fields": [
@@ -3950,12 +3950,12 @@
       ]
     },
     "TheRealKamisama": {
-      "checked_at": "2026-11-07T12:03:36Z",
-      "followers": 36,
+      "checked_at": "2026-12-08T18:03:19Z",
+      "followers": 34,
       "following": 42,
-      "public_repos": 40,
+      "public_repos": 46,
       "created_at": "2018-01-01T16:40:58Z",
-      "contributions": 87,
+      "contributions": 240,
       "profile_fields": [
         "bio",
         "location"
@@ -4115,12 +4115,12 @@
       ]
     },
     "uetcis": {
-      "checked_at": "2026-11-08T12:03:36Z",
+      "checked_at": "2026-12-08T18:03:19Z",
       "followers": 250,
-      "following": 264,
+      "following": 268,
       "public_repos": 43,
       "created_at": "2017-02-09T04:16:05Z",
-      "contributions": 228,
+      "contributions": 212,
       "profile_fields": [
         "name",
         "bio",
@@ -4763,12 +4763,12 @@
       ]
     },
     "zhuoyuc": {
-      "checked_at": "2026-11-07T12:03:36Z",
-      "followers": 89,
+      "checked_at": "2026-12-08T18:03:19Z",
+      "followers": 86,
       "following": 315,
       "public_repos": 23,
       "created_at": "2016-06-24T04:45:30Z",
-      "contributions": 31,
+      "contributions": 30,
       "profile_fields": [
         "name",
         "blog"
