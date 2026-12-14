@@ -4858,10 +4858,10 @@
       ]
     },
     "EdwinWang0225": {
-      "checked_at": "2026-11-13T12:03:37Z",
-      "followers": 17,
-      "following": 110,
-      "public_repos": 47,
+      "checked_at": "2026-12-14T12:04:19Z",
+      "followers": 18,
+      "following": 111,
+      "public_repos": 49,
       "created_at": "2021-12-15T16:48:22Z",
       "contributions": 8,
       "profile_fields": [
@@ -4952,15 +4952,14 @@
       ]
     },
     "wcfcarolina13": {
-      "checked_at": "2026-11-14T12:03:29Z",
+      "checked_at": "2026-12-14T12:04:19Z",
       "followers": 1,
       "following": 13,
-      "public_repos": 19,
+      "public_repos": 13,
       "created_at": "2015-02-12T01:09:54Z",
-      "contributions": 734,
+      "contributions": 1161,
       "profile_fields": [
         "name",
-        "company",
         "location",
         "blog"
       ]
