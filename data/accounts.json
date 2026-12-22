@@ -189,10 +189,10 @@
       ]
     },
     "9chu": {
-      "checked_at": "2026-11-21T12:03:41Z",
-      "followers": 277,
+      "checked_at": "2026-12-22T06:03:33Z",
+      "followers": 276,
       "following": 104,
-      "public_repos": 69,
+      "public_repos": 70,
       "created_at": "2013-04-12T13:06:43Z",
       "contributions": 1,
       "profile_fields": [
@@ -4906,12 +4906,12 @@
       ]
     },
     "arpitrajjj": {
-      "checked_at": "2026-11-21T12:03:41Z",
-      "followers": 1632,
-      "following": 54762,
-      "public_repos": 9,
+      "checked_at": "2026-12-22T06:03:33Z",
+      "followers": 1694,
+      "following": 50688,
+      "public_repos": 3,
       "created_at": "2026-07-26T03:43:56Z",
-      "contributions": 80,
+      "contributions": 15,
       "profile_fields": [
         "name",
         "location"
